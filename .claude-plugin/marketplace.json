@@ -1,0 +1,14 @@
+{
+  "name": "dev-quality",
+  "owner": {
+    "name": "chetana",
+    "email": "chetana.yin@djust.io"
+  },
+  "plugins": [
+    {
+      "name": "dev-quality",
+      "source": "./",
+      "description": "Règles et skills simples pour travailler en qualité avec Claude Code"
+    }
+  ]
+}
